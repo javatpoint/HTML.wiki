@@ -1,4 +1,7 @@
 Here are some [HTML interview questions along with their answers](https://www.javatpoint.com/html-interview-questions) for both fresher and experienced candidates:
+Table of Content 
+
+[What is HTML?](https://github.com/javatpoint/HTML/wiki/Top-20-HTML-Interview-Questions-and-Answers-for-Fresher-and-Experienced#1-what-is-html)
 
 ## HTML Interview Questions and Answers for Fresher:
 
