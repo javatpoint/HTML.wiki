@@ -34,7 +34,7 @@ HTML elements define the structure and content of the web page, whereas attribut
 
 ### What are the block-level elements in HTML?
 
-Block-level elements are those that create a block on the page and typically start on a new line. Examples include <div>, <p>, <h1>-<h6>, <ul>, <ol>, etc.
+Block-level elements are those that create a block on the page and typically start on a new line. Examples include `<div>`, `<p>`, `<h1>-<h6>`, `<ul>`, `<ol>`, etc.
 
 ### What are inline elements in HTML?
 
@@ -62,7 +62,7 @@ HTML5 is the latest version of HTML and comes with new features, better support 
 
 ### What are the new features introduced in HTML5?
 
-Some new features introduced in HTML5 include semantic elements (<header>, <nav>, <section>, <article>, etc.), new form input types, video and audio elements, canvas element for drawing graphics, local storage, and geolocation APIs.
+Some new features introduced in HTML5 include semantic elements (`<header>`, `<nav>`, `<section>`, `<article>`, etc.), new form input types, video and audio elements, canvas element for drawing graphics, local storage, and geolocation APIs.
 
 ### Explain the purpose and usage of the "data-" attributes in HTML5.
 
@@ -74,7 +74,7 @@ HTML provides various input types such as text, password, number, email, checkbo
 
 ### How do you include audio and video in HTML?
 
-Audio and video can be included using the <audio> and <video> elements respectively. You can specify the source file using the "src" attribute and define fallback content for older browsers.
+Audio and video can be included using the `<audio>` and `<video>` elements respectively. You can specify the source file using the "src" attribute and define fallback content for older browsers.
 
 ### What is the purpose of the "canvas" element in HTML5?
 
