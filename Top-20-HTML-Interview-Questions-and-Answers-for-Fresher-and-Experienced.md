@@ -38,11 +38,12 @@ Block-level elements are those that create a block on the page and typically sta
 
 ### What are inline elements in HTML?
 
-Inline elements are those that do not start on a new line and only take up as much space as necessary. Examples include `<span>`, <a>, <strong>, <em>, <img>, etc.
+Inline elements are those that do not start on a new line and only take up as much space as necessary. 
+Examples include `<span>`, `<a>`, `<strong>`, `<em>`, `<img>`, etc.
 
 ### How do you create a hyperlink in HTML?
 
-Hyperlinks are created using the anchor tag <a>. For example:
+Hyperlinks are created using the anchor tag `<a>`. For example:
 
 `<a href="https://www.example.com">Link Text</a>`
 
