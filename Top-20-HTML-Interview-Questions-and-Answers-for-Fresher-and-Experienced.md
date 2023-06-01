@@ -14,7 +14,7 @@ The different versions of HTML include HTML, HTML4, XHTML, and HTML5.
 
 The basic structure of an HTML document consists of the following elements:
 
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
   <head>
     <title>Title of the document</title>
@@ -22,7 +22,7 @@ The basic structure of an HTML document consists of the following elements:
   <body>
     Content of the document
   </body>
-</html>`
+</html>
 
 ### Explain the purpose of HTML tags.
 
