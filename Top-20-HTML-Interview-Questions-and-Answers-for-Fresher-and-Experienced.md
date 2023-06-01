@@ -14,15 +14,15 @@ The different versions of HTML include HTML, HTML4, XHTML, and HTML5.
 
 The basic structure of an HTML document consists of the following elements:
 
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Title of the document</title>
-  </head>
-  <body>
+`<!DOCTYPE html>`
+`<html>`
+  `<head>`
+    `<title>Title of the document</title>`
+  `</head>`
+  `<body>`
     Content of the document
-  </body>
-</html>
+  `</body>`
+`</html>`
 
 ### Explain the purpose of HTML tags.
 
@@ -38,7 +38,7 @@ Block-level elements are those that create a block on the page and typically sta
 
 ### What are inline elements in HTML?
 
-Inline elements are those that do not start on a new line and only take up as much space as necessary. Examples include <span>, <a>, <strong>, <em>, <img>, etc.
+Inline elements are those that do not start on a new line and only take up as much space as necessary. Examples include `<span>`, <a>, <strong>, <em>, <img>, etc.
 
 ### How do you create a hyperlink in HTML?
 
