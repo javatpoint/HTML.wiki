@@ -2,15 +2,15 @@ Here are some [HTML interview questions along with their answers](https://www.ja
 
 ## HTML Interview Questions and Answers for Fresher:
 
-### What is HTML?
+### 1. What is HTML?
 
 HTML stands for HyperText Markup Language. It is the standard markup language used for creating web pages and web applications.
 
-### What are the different versions of HTML?
+### 2. What are the different versions of HTML?
 
 The different versions of HTML include HTML, HTML4, XHTML, and HTML5.
 
-### What is the basic structure of an HTML document?
+### 3. What is the basic structure of an HTML document?
 
 The basic structure of an HTML document consists of the following elements:
 
